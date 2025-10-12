@@ -7,7 +7,7 @@ function init_environment() {
     export ANDROID_BUILD_TOP=${TOPDIR}
     export CHIPSET_COMPANY=QCOM
     export OPLUS_VND_BUILD_PLATFORM=SM8550
-    export ANDROID_PRODUCT_OUT=${TOPDIR}/out/target/product/$variants_platform
+    export ANDROID_PRODUCT_OUT=${TOPDIR}/out/target/product/aston
     export TARGET_BOARD_PLATFORM=$variants_platform
 }
 
