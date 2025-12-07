@@ -9,6 +9,8 @@ function init_environment() {
     export OPLUS_VND_BUILD_PLATFORM=SM8550
     export ANDROID_PRODUCT_OUT=${TOPDIR}/out/target/product/aston
     export TARGET_BOARD_PLATFORM=$variants_platform
+    export EXT_MODULES=$(cat kernel_platform/oplus/config/modules.ext.5.15.qcom)
+
 }
 
 function build_cmd() {
