@@ -11,6 +11,11 @@ function init_environment() {
     export TARGET_BOARD_PLATFORM=$variants_platform
     export EXT_MODULES=$(cat kernel_platform/oplus/config/modules.ext.5.15.qcom)
 
+    # Define recovery-only kernel modules.
+    # These modules are loaded *in addition to* MODULES_LIST(vendor_boot modules list)
+    # and only during first-stage init when booting into recovery.
+    # This is NOT a complete module list for recovery.
+    export MODULES_RECOVERY_LIST=${TOPDIR}/kernel_platform/oplus/config/modules.list.vendor_boot.ext.recovery
 }
 
 function build_cmd() {
